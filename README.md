@@ -1,6 +1,6 @@
 # ALBERT-Documentation
 
-![Albert](Media/Albert_Looking_Sleepy.jpeg)
+<img src="Media/Albert_Looking_Sleepy.jpeg" alt="Albert" width="400">
 
 # CAD STATUS
 Albert is a 14-servo animatronic consisting of 12 standard-size servos and 2 micro servos. While Albert is past its first prototype and is fully assembled, certain parts of the current CAD model require updates due to minor feature, sizing, and alignment issues. These tweaks will be addressed in time; meanwhile, any STL files with known issues are marked with "WIP" in the file name. 

@@ -9,6 +9,11 @@ Albert's most recent features include his monkey ears and tail. These do not hav
   <img src="Media/Albert_Looking_Sleepy.jpeg" alt="Albert" width="400">
 </p>
 
+# Electrical Architecture
+The following diagram illustrates Albert's electrical system. While Avery's is unlikely to change drastically anytime soon, Albert's is still in development. I do have a few interesting notes on progress with Albert as I have been able to get him fully up and moving several times. So far testing has been done in an animatronic control software called "Bottango", but I am looking to move over to Gazebo as I get better at using ROS2. Albert's screen face also works with a simple facial expression node. 
+
+![The Brain(s)](Electrical%20Diagram/Block_Diagram%20(File%20Types)/ALBERT_Electrical.jpg)
+
 # COMMUNITY-ONLY PROJECT NOTICE 
 
 [License: CC BY-NC-SA 4.0](https://creativecommons.org)

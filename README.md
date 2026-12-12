@@ -14,13 +14,10 @@ The following diagram illustrates Albert's electrical system. While Avery's is u
 
 ![The Brain(s)](Electrical%20Diagram/Block_Diagram%20(File%20Types)/ALBERT_Electrical.jpg)
 
-# COMMUNITY-ONLY PROJECT NOTICE 
+# LICENSE PROJECT NOTICE 
 
-[License: CC BY-NC-SA 4.0](https://creativecommons.org)
+Unless otherwise specified, original documentation, electrical diagrams, photographs, and other creative materials in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Software and source code in this repository are licensed under the MIT License.
 
-This repository is licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License**.
+Original CAD models and mechanical design files are excluded from the above licenses and are separately licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0). See the LICENSE file in the CAD directory.
 
-*   **Community Use:** You are fully welcome to download, 3D print, modify, and build this robot for personal, educational, or hobby use.
-*   **No Selling / No Corporate Use:** No individual may sell kits or parts of this robot, and no corporate entities may manufacture or use these design files for commercial gain.
-*   **ShareAlike:** Any remixes or modifications you share must be released under this exact same license.
-
+(Third-party materials remain subject to their respective licenses and copyright terms.)
